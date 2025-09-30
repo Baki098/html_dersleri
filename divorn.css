@@ -1,0 +1,36 @@
+#header
+{
+    background-color: crimson;
+    height: 100px;
+}
+#section
+{
+    background-color: lightgrey;
+    height: 100px;
+    width: 25%;
+    float: left;
+}
+#section
+{
+    background-color: lightgrey;
+    height: 100px;
+    width: 50%;
+    float: left;
+}
+#section
+{
+    background-color: lightgrey;
+    height: 100px;
+    width: 25%;
+    float: left;
+}
+#clear{
+    clear: both;
+}
+
+#footer
+{
+    background-color: crimson;
+    height: 100px;
+    
+}

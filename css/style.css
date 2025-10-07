@@ -1,0 +1,42 @@
+*{
+
+    box-sizing: border-box;
+}
+.yazi{
+    color:azure;
+    font-size: 20px;
+    padding-left: 190px;
+}
+.bosluk{
+    padding: 30px;
+}
+#sayfa{
+    background-color: black;
+    width: 1200px;
+    margin-top: 10px ;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: aquamarine;
+}
+#resim_kutusu{
+
+    width:25%;
+    padding: 5 px;
+    float:left;
+}
+
+#yazi_kutusu{
+    width:70%;
+    padding:5px;
+    float:left;
+}
+.row{
+    width: 100%;
+}
+.row::after{
+    display: block;
+    content: "";
+    clear : both;
+
+}

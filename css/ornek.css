@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: rgb(143, 167, 184);
+}
+img {
+  width: 100%;
+  padding: 50px;
+  float: right;
+}
+header {
+  width: 100%;
+  background-color: blueviolet;
+  color: white;
+  padding: 30px 30px;
+  text-align: center;
+}
+nav {
+  overflow: hidden;
+  width: 100%;
+  padding: 10px;
+  background-color: gray;
+}
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  float: left;
+}
+nav ul li a {
+  display: inline-block;
+  color: wheat;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px 16px;
+}
+nav ul li a:hover {
+  color: chartreuse;
+  background-color: crimson;
+  transition: 0.9;
+}
+#sayfa {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgb(29, 140, 204);
+}
+
+.sayfayuzde80 {
+  width: 70%;
+  padding: 55px;
+  float: left;
+}
+.sayfayuzde20 {
+  width: 30%;
+  padding: 5px;
+  float: left;
+}
+.row {
+  width: 100%;
+}
+.row::after {
+  display: block;
+  content: "";
+  clear: both;
+}
+.sayfayuzde50 {
+  width: 50%;
+  padding: 50px;
+  float: left;
+}
+.sayfayuzde30 {
+  width: 30%;
+  padding: 5px;
+  float: left;
+}
+.sayfayuzde70 {
+  width: 70%;
+  padding: 55px;
+  float: left;
+  font-size: 20;
+}

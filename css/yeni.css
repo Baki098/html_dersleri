@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+nav .logo img {
+  width: 3%;  
+}
+#menu{
+  width: 97%;
+
+}
+#sayfa {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgb(29, 140, 204);
+}
+
+nav {
+  overflow: hidden;
+  width: 100%;
+  padding: 8px;
+  background-color: gray;
+}
+nav ul {
+
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  float: right;
+}
+nav ul li a {
+  display: inline-block;
+  color: wheat;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px 16px;
+}
+nav ul li a:hover {
+  color: chartreuse;
+  background-color: crimson;
+  transition: 0.9;
+}
+
